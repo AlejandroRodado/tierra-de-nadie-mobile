@@ -75,12 +75,7 @@ const estancias = {
     frase: 'Unidad de Cuidados Intensivos.',
     imagen: 'img/uci.png',
 
-    opciones: [
-        {
-            texto: 'Conocer fecha de publicación',
-            ficha: 'publicacion'
-        }
-    ]
+    opciones: []
 },
 
 
@@ -210,7 +205,7 @@ publicacion: {
             'Capítulo 1 — La carta.',
             'Capítulo 2 — Volver a escribirte.',
             'Capítulo 3 — Volver a quererte.',
-            'Capítulo 4 — Mmm.',
+            'Capítulo 4 — Nana del niño rubio.',
             'Capítulo 5 — VHS.',
             'Capítulo 6 — Corazón temblando.',
             'Capítulo 7 — SI ESTUVIÉRAMOS JUNTOS (Interludio).',
@@ -233,7 +228,7 @@ publicacion: {
             '1. La carta: Sobre el miedo a confesar lo que sentimos y perder a alguien que queremos.',
             '2. Volver a escribirte: Sobre el arrepentimiento de haber perdido a alguien y las ganas de recuperar lo que hubo.',
             '3. Volver a quererte: Sobre las dificultades de volver a confiar y querer después de haber sufrido.',
-            '4. Mmm: Sobre el miedo a dormir, las pesadillas y los monstruos que aparecen por la noche, en formato de nana.',
+            '4. Nana del niño rubio: Sobre el miedo a dormir, las pesadillas y los monstruos que aparecen por la noche, en formato de nana.',
             '5. VHS: Sobre la nostalgia de la infancia y los recuerdos de una felicidad que ya no existe.',
             '6. Corazón temblando: Sobre el dolor de perder a alguien que queríamos y el miedo a no poder olvidarlo.',
             '7. SI ESTUVIÉRAMOS JUNTOS (Interludio): Sobre imaginar una relación imposible y sufrir por aquello que nunca llegará a ocurrir.',
